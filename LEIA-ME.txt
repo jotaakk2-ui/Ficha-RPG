@@ -1,9 +1,13 @@
-FICHA RPG - app para a tela inicial (by: jotaa)
+FICHA RPG - by: jotaa
 
-1) Coloque TODOS os arquivos desta pasta em uma hospedagem de sites estaticos (por exemplo Vercel Drop em vercel.com/drop, ou Netlify Drop).
-2) No iPhone, abra o link no Safari (nao no WhatsApp).
-3) Toque em Compartilhar > Adicionar a Tela de Inicio.
-4) Abra pelo icone. Depois da primeira vez funciona sem internet.
+COMO COLOCAR NO AR (GitHub Pages)
+1) Descompacte este zip no celular ou no computador. Voce vai ver 6 arquivos: index.html, sw.js, manifest.webmanifest, icon-180.png, icon-192.png e icon-512.png.
+2) No GitHub, abra o repositorio > Add file > Upload files e envie os 6 arquivos de uma vez (todos na raiz, fora de pastas). Depois toque em Commit changes.
+3) Settings > Pages > Deploy from a branch > main > / (root). Espere cerca de 1 minuto.
+4) Abra o link no Safari (iPhone) ou Chrome (Android) > Compartilhar > Adicionar a Tela de Inicio.
 
-Os dados ficam guardados dentro do app da tela inicial. Para trazer personagens de outro lugar, use Config > Importar ficha.
-Para atualizar o app no futuro, troque o numero da versao em sw.js (ficha-rpg-v15 para v16) e envie os arquivos de novo.
+ATUALIZAR DEPOIS
+Envie os arquivos de novo (principalmente sw.js, com o numero da versao trocado, por exemplo ficha-rpg-v15 para ficha-rpg-v16). Feche e abra o app de novo.
+
+SALVAR OS PERSONAGENS
+Use o botao Salvar de vez em quando para guardar o backup (ficha-rpg.json). Para restaurar: Config > Importar ficha.
