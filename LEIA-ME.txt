@@ -1,0 +1,13 @@
+FICHA RPG - by: jotaa
+
+COMO COLOCAR NO AR (GitHub Pages)
+1) Descompacte este zip no celular ou no computador. Voce vai ver 6 arquivos: index.html, sw.js, manifest.webmanifest, icon-180.png, icon-192.png e icon-512.png.
+2) No GitHub, abra o repositorio > Add file > Upload files e envie os 6 arquivos de uma vez (todos na raiz, fora de pastas). Depois toque em Commit changes.
+3) Settings > Pages > Deploy from a branch > main > / (root). Espere cerca de 1 minuto.
+4) Abra o link no Safari (iPhone) ou Chrome (Android) > Compartilhar > Adicionar a Tela de Inicio.
+
+ATUALIZAR DEPOIS
+Envie os arquivos de novo (principalmente sw.js, com o numero da versao trocado, por exemplo ficha-rpg-v19 para ficha-rpg-v20). Feche e abra o app de novo.
+
+SALVAR OS PERSONAGENS
+Use o botao Salvar de vez em quando para guardar o backup (ficha-rpg.json). Para restaurar: Config > Importar ficha.
